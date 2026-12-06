@@ -1,0 +1,30 @@
+Engine User Settings Features for UE5:
+
+* Switch graphics API in game: DirectX 11, DirectX 12 or Vulkan.
+* Change Shader Model in game (SM6, SM5, Performance Mode) like Fortnite, with SM6 support detection.
+* Global Illumination and Reflections: Lumen, Screen Space or off, with Lumen quality settings.
+* Toggle MegaLights, Nanite and hardware ray tracing.
+* Shadows: Shadow Maps or Virtual Shadow Maps, resolution, distance and cascades.
+* Upscaling: TSR, TAA, FXAA, MSAA, plus DLSS, FSR and XeSS when their plugins are enabled.
+* Resolution presets and dynamic resolution with a target frame rate.
+* Post-processing: Bloom, AO, Lens Flares, Motion Blur, Depth of Field, Volumetric Fog and more.
+* Effects, LOD and textures: Niagara quality, view distance, LODs, anisotropy and texture pool.
+* Low latency mode and NVIDIA Reflex.
+* Graphics presets, profiles and Auto Configure based on the player's hardware.
+* In-game shader and PSO pre-compilation.
+* Auto save: settings are clamped, saved and restored at startup.
+* Example map with a complete settings menu.
+
+Code Modules:
+
+* EngineUserSettings (Runtime)
+
+Number of Blueprints: 8
+Number of C++ Classes: 3
+Network Replicated: No
+Supported Development Platforms: Windows
+Supported Target Build Platforms: Windows
+Discord: https://discord.gg/DBNATxA6Jx
+Documentation: [Documentation Website](https://engine-user-settings-documentation.vercel.app/)
+Issues: [Report it here!](https://github.com/nathancmiguel/EngineUserSettings-Documentation/issues)
+Example Project: [Demo Project](https://github.com/nathancmiguel/EngineUserSettings-Documentation/releases/tag/Demo)
